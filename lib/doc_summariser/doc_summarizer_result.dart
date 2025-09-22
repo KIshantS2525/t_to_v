@@ -28,7 +28,7 @@ const Map<String, String> languageCodeMap = {
   "Assamese": "as",
   "Oriya": "or",
   "Punjabi": "pa",
-  "Bhojpuri": "bho"
+  "Bhojpuri": "hi"
 };
 
 // Colors remain the same as before
